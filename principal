@@ -1,0 +1,59 @@
+using System;
+
+namespace Pessoa
+{
+    class Pessoa
+    {
+        //atributos
+        public string nome;
+        public string email;
+        public string login;
+        public string senha;
+
+        //métodos
+        public void provarExistencia()
+        {
+            Console.WriteLine("Oi, eu existo!");
+        }
+
+        //método principal
+        static void Main(string[] args)
+        {
+            //método construtor
+            //TIPO_DO_DANO | NOME DA INTÂNCIA (OBJETO) | OPERADOR NEW | MÉTODO CONSTRUTOR
+            Pessoa pessoa1 = new Pessoa();
+
+            //invocar o método provarExistencia
+            pessoa1.provarExistencia();
+
+            //inserir dados no objeto
+            pessoa1.nome = "Elias";
+            pessoa1.email = "e@e";
+            pessoa1.login = "elias";
+            pessoa1.senha = "123";
+
+            //recuperar os dados do objeto
+            Console.WriteLine(pessoa1.nome);
+            Console.WriteLine(pessoa1.email);
+            Console.WriteLine(pessoa1.login);
+            Console.WriteLine(pessoa1.senha);
+
+            Pessoa pessoa2 = new Pessoa();
+
+            //invocar o método provarExistencia
+            pessoa2.provarExistencia();
+
+            //inserir dados no objeto
+            pessoa2.nome = "Rapha";
+            pessoa2.email = "r@r";
+            pessoa2.login = "raphafinha";
+            pessoa2.senha = "1501";
+
+            //recuperar os dados do objeto
+            Console.WriteLine(pessoa2.nome);
+            Console.WriteLine(pessoa2.email);
+            Console.WriteLine(pessoa2.login);
+            Console.WriteLine(pessoa2.senha);
+        }
+    }
+}
